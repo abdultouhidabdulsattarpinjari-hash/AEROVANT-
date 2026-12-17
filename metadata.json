@@ -1,0 +1,10 @@
+{
+  "name": "AEROVANT — Learn • Play • Grow",
+  "description": "Master languages, chess, math, and music with intelligent AI tutoring, gamified learning paths, and interactive challenges.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
